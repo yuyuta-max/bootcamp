@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding: 0;
+
+
+}
+.navigation{
+    background-color: rgb(62, 62, 118);
+    padding: 20px 0;
+}
+.navigation h1{
+    /* relative - original position*/
+    position: relative;
+    left: 10%;
+    width: 90%;
+
+}
+
+.announcement{
+    background-color: antiquewhite;
+    height: 400px;
+    position: relative;
+}
+
+.announcement h2{ 
+
+    color: aqua;
+    text-transform: capitalize;
+    font-size: 60px;
+    font-family: impact;
+    letter-spacing: 3px;
+    /*absolute -relative to parent*/
+    position: absolute;
+    left: 10%;
+    top: 40%;
+}
+
+.parent{
+    width:250px;
+    height:150px;
+    border: 2px solid green;
+    position:relative;
+}
+
+.child{
+    width: 50px;
+    height: 50px;
+    background-color: blueviolet;
+    position: absolute;
+    bottom: 30%;
+    right: 10%;
+}

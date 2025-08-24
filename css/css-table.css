@@ -1,0 +1,11 @@
+table,th,td{
+
+    border: 1px solid black;
+    width: 250px;
+    empty-cells: hide;/* I can use hide or show*/
+    border-collapse: separate;/* I  can use separate or collaps*/
+    border-spacing: 15px;
+
+}
+
+

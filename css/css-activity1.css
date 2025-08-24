@@ -1,0 +1,21 @@
+table{
+    border: 5px solid black;
+}
+
+td,th{
+    text-align: center;
+}
+
+thead{
+    background-color: #fc8a8a;
+
+}
+
+.odd{
+    background-color: #ffd4d3;
+}
+
+.even{
+    background-color: #fff;
+}
+

@@ -1,0 +1,22 @@
+/**img{
+    width: 500px;
+    height: 600px;
+}*/
+
+body{
+
+    background-image: url('../images/aya.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: contain;
+    background-position: center center;
+
+}
+
+.example1 {
+    background-color: yellow;
+}
+
+div {
+    background-color: brown;
+}

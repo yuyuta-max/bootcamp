@@ -1,0 +1,25 @@
+.display-block{
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    display:block;
+    /* element will behave like a block element */
+}
+
+.display-inline{
+    border: 1px solid blue;
+    display: inline;
+}
+
+.inline-block{
+    border: 1px solid green;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+}
+
+.display-none{
+    display: none;
+}
+
+

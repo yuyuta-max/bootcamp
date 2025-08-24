@@ -1,0 +1,12 @@
+ul{
+    list-style-type: square; 
+}
+
+ol{
+    list-style-type: upper-roman;
+}
+
+ul.list{
+    list-style: circle inside; /** inside　なら●が外にある**/
+}
+

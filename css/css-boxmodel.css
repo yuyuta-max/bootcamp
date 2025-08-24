@@ -1,0 +1,87 @@
+h2{
+    background-color: tomato;
+    color: #ffffff
+    ;
+}
+
+p{
+    color: aqua;
+}
+
+
+/*div{
+    background-color:rgb(167,156,156,0.4);
+    width: 50%;
+    /*height: 300px;
+    border:15px solid red;
+   /* margin: 40px 80px 90px 100px;
+   margin-top: 30px;
+   padding: 15px solid red;
+
+   }*/
+
+
+.box1{
+    border:2px solid blue;
+    width:250px;
+    height: 250px;
+    margin-bottom: 15px;
+
+/*hidden - hide the overflowing content/s */
+/* scroll - add a scroller*/
+overflow: scroll;
+/*overflow: hidden;*/
+
+/* (1) horizontal - positiver, right, negative, left */
+/* (2) vertical - positive, bottom, negative, top*/
+/* (3) blur - bigger value, more blur*/
+/* (4) spread - size of the shadow*/
+/* (5) color */
+
+
+box-shadow: 8px 8px 15px 5px #000f;
+
+/*margin-left: 8px 8px 15px 2px blue;*/
+margin-left: auto;
+}
+
+
+
+.box2{
+    width: 300px;
+    height: 50px;
+   /* border-top:5px solid green;
+    border-left:5px solid yellow ;*/
+    border: 5px solid green;
+    /* total width = 310px*/
+    /* total height= 50+10+30*/
+    padding: 15px;
+
+    /**/
+    margin-right: auto;
+
+
+}
+
+.box3{
+    width: 300px;
+    height:50px;
+
+    border: 5px solid goldenrod;
+    padding:15px;
+    /* border-box - follow the original width even after adding border and padding*/
+    box-sizing: border-box;
+    /* total width = 300px*/
+
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+
+
+
+
+
+
+

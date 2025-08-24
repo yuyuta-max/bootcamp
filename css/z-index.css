@@ -1,0 +1,4 @@
+.z-index{
+    position: absolute;
+    z-index: -1; /*写真が後ろにくる感じ。写真の上に文字がでてくる感じのコード*/
+}
